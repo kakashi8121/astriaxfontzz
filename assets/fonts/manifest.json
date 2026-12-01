@@ -1,0 +1,534 @@
+[
+  {
+    "family": "Orbitron",
+    "weight": 700,
+    "category": "Display",
+    "fileName": "Orbitron.ttf",
+    "fileSize": 17708
+  },
+  {
+    "family": "Audiowide",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Audiowide.ttf",
+    "fileSize": 46972
+  },
+  {
+    "family": "Michroma",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Michroma.ttf",
+    "fileSize": 61440
+  },
+  {
+    "family": "Rajdhani",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "Rajdhani.ttf",
+    "fileSize": 372568
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": 700,
+    "category": "Display",
+    "fileName": "ChakraPetch.ttf",
+    "fileSize": 70140
+  },
+  {
+    "family": "Syncopate",
+    "weight": 700,
+    "category": "Display",
+    "fileName": "Syncopate.ttf",
+    "fileSize": 61016
+  },
+  {
+    "family": "Exo 2",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "Exo2.ttf",
+    "fileSize": 143896
+  },
+  {
+    "family": "Electrolize",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Electrolize.ttf",
+    "fileSize": 51320
+  },
+  {
+    "family": "Russo One",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "RussoOne.ttf",
+    "fileSize": 36816
+  },
+  {
+    "family": "Bruno Ace SC",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "BrunoAceSC.ttf",
+    "fileSize": 54628
+  },
+  {
+    "family": "Silkscreen",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Silkscreen.ttf",
+    "fileSize": 31320
+  },
+  {
+    "family": "Press Start 2P",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "PressStart2P.ttf",
+    "fileSize": 115280
+  },
+  {
+    "family": "VT323",
+    "weight": 400,
+    "category": "Monospace",
+    "fileName": "VT323.ttf",
+    "fileSize": 147320
+  },
+  {
+    "family": "Share Tech Mono",
+    "weight": 400,
+    "category": "Monospace",
+    "fileName": "ShareTechMono.ttf",
+    "fileSize": 41912
+  },
+  {
+    "family": "Bebas Neue",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "BebasNeue.ttf",
+    "fileSize": 56136
+  },
+  {
+    "family": "Anton",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Anton.ttf",
+    "fileSize": 130324
+  },
+  {
+    "family": "Black Ops One",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "BlackOpsOne.ttf",
+    "fileSize": 162480
+  },
+  {
+    "family": "Bangers",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Bangers.ttf",
+    "fileSize": 91216
+  },
+  {
+    "family": "Bungee",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Bungee.ttf",
+    "fileSize": 110456
+  },
+  {
+    "family": "Bungee Shade",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "BungeeShade.ttf",
+    "fileSize": 293136
+  },
+  {
+    "family": "Bungee Inline",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "BungeeInline.ttf",
+    "fileSize": 143792
+  },
+  {
+    "family": "Righteous",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "Righteous.ttf",
+    "fileSize": 40364
+  },
+  {
+    "family": "Monoton",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "Monoton.ttf",
+    "fileSize": 49768
+  },
+  {
+    "family": "Faster One",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "FasterOne.ttf",
+    "fileSize": 90676
+  },
+  {
+    "family": "Rubik Glitch",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "RubikGlitch.ttf",
+    "fileSize": 384304
+  },
+  {
+    "family": "Rampart One",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "RampartOne.ttf",
+    "fileSize": 3406536
+  },
+  {
+    "family": "Titan One",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "TitanOne.ttf",
+    "fileSize": 52188
+  },
+  {
+    "family": "Alfa Slab One",
+    "weight": 400,
+    "category": "Display",
+    "fileName": "AlfaSlabOne.ttf",
+    "fileSize": 91272
+  },
+  {
+    "family": "UnifrakturMaguntia",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "UnifrakturMaguntia.ttf",
+    "fileSize": 73352
+  },
+  {
+    "family": "Cinzel Decorative",
+    "weight": 700,
+    "category": "Decorative",
+    "fileName": "CinzelDecorative.ttf",
+    "fileSize": 60312
+  },
+  {
+    "family": "Creepster",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "Creepster.ttf",
+    "fileSize": 60644
+  },
+  {
+    "family": "Nosifer",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "Nosifer.ttf",
+    "fileSize": 41252
+  },
+  {
+    "family": "Metal Mania",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "MetalMania.ttf",
+    "fileSize": 244248
+  },
+  {
+    "family": "Pirata One",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "PirataOne.ttf",
+    "fileSize": 53672
+  },
+  {
+    "family": "Rye",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "Rye.ttf",
+    "fileSize": 178076
+  },
+  {
+    "family": "Eater",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "Eater.ttf",
+    "fileSize": 82176
+  },
+  {
+    "family": "Shojumaru",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "Shojumaru.ttf",
+    "fileSize": 69224
+  },
+  {
+    "family": "Reggae One",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "ReggaeOne.ttf",
+    "fileSize": 1968816
+  },
+  {
+    "family": "Uncial Antiqua",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "UncialAntiqua.ttf",
+    "fileSize": 61044
+  },
+  {
+    "family": "MedievalSharp",
+    "weight": 400,
+    "category": "Decorative",
+    "fileName": "MedievalSharp.ttf",
+    "fileSize": 146116
+  },
+  {
+    "family": "Syne",
+    "weight": 800,
+    "category": "Display",
+    "fileName": "Syne.ttf",
+    "fileSize": 52868
+  },
+  {
+    "family": "Cinzel",
+    "weight": 700,
+    "category": "Serif",
+    "fileName": "Cinzel.ttf",
+    "fileSize": 46124
+  },
+  {
+    "family": "Playfair Display",
+    "weight": 700,
+    "category": "Serif",
+    "fileName": "PlayfairDisplay.ttf",
+    "fileSize": 123536
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": 700,
+    "category": "Serif",
+    "fileName": "CormorantGaramond.ttf",
+    "fileSize": 289992
+  },
+  {
+    "family": "Bodoni Moda",
+    "weight": 700,
+    "category": "Serif",
+    "fileName": "BodoniModa.ttf",
+    "fileSize": 44844
+  },
+  {
+    "family": "Abril Fatface",
+    "weight": 400,
+    "category": "Serif",
+    "fileName": "AbrilFatface.ttf",
+    "fileSize": 56308
+  },
+  {
+    "family": "DM Serif Display",
+    "weight": 400,
+    "category": "Serif",
+    "fileName": "DMSerifDisplay.ttf",
+    "fileSize": 70348
+  },
+  {
+    "family": "Prata",
+    "weight": 400,
+    "category": "Serif",
+    "fileName": "Prata.ttf",
+    "fileSize": 96016
+  },
+  {
+    "family": "Merriweather",
+    "weight": 700,
+    "category": "Serif",
+    "fileName": "Merriweather.ttf",
+    "fileSize": 586052
+  },
+  {
+    "family": "Permanent Marker",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "PermanentMarker.ttf",
+    "fileSize": 73276
+  },
+  {
+    "family": "Sedgwick Ave Display",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "SedgwickAveDisplay.ttf",
+    "fileSize": 135440
+  },
+  {
+    "family": "Rock Salt",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "RockSalt.ttf",
+    "fileSize": 118864
+  },
+  {
+    "family": "Pacifico",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "Pacifico.ttf",
+    "fileSize": 251232
+  },
+  {
+    "family": "Great Vibes",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "GreatVibes.ttf",
+    "fileSize": 362736
+  },
+  {
+    "family": "Dancing Script",
+    "weight": 700,
+    "category": "Handwritten",
+    "fileName": "DancingScript.ttf",
+    "fileSize": 76596
+  },
+  {
+    "family": "Satisfy",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "Satisfy.ttf",
+    "fileSize": 46652
+  },
+  {
+    "family": "Sacramento",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "Sacramento.ttf",
+    "fileSize": 64108
+  },
+  {
+    "family": "Kaushan Script",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "KaushanScript.ttf",
+    "fileSize": 179848
+  },
+  {
+    "family": "Caveat",
+    "weight": 700,
+    "category": "Handwritten",
+    "fileName": "Caveat.ttf",
+    "fileSize": 251256
+  },
+  {
+    "family": "Shadows Into Light",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "ShadowsIntoLight.ttf",
+    "fileSize": 39508
+  },
+  {
+    "family": "Lobster",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "Lobster.ttf",
+    "fileSize": 392208
+  },
+  {
+    "family": "Yellowtail",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "Yellowtail.ttf",
+    "fileSize": 60864
+  },
+  {
+    "family": "Mr Dafoe",
+    "weight": 400,
+    "category": "Handwritten",
+    "fileName": "MrDafoe.ttf",
+    "fileSize": 46100
+  },
+  {
+    "family": "Inter",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "Inter.ttf",
+    "fileSize": 326468
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "SpaceGrotesk.ttf",
+    "fileSize": 69308
+  },
+  {
+    "family": "Montserrat",
+    "weight": 800,
+    "category": "Sans Serif",
+    "fileName": "Montserrat.ttf",
+    "fileSize": 183604
+  },
+  {
+    "family": "Poppins",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "Poppins.ttf",
+    "fileSize": 150292
+  },
+  {
+    "family": "Outfit",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "Outfit.ttf",
+    "fileSize": 48340
+  },
+  {
+    "family": "Sora",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "Sora.ttf",
+    "fileSize": 46152
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "PlusJakartaSans.ttf",
+    "fileSize": 63336
+  },
+  {
+    "family": "Oswald",
+    "weight": 700,
+    "category": "Sans Serif",
+    "fileName": "Oswald.ttf",
+    "fileSize": 86416
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": 700,
+    "category": "Monospace",
+    "fileName": "JetBrainsMono.ttf",
+    "fileSize": 112092
+  },
+  {
+    "family": "Fira Code",
+    "weight": 700,
+    "category": "Monospace",
+    "fileName": "FiraCode.ttf",
+    "fileSize": 179384
+  },
+  {
+    "family": "Space Mono",
+    "weight": 700,
+    "category": "Monospace",
+    "fileName": "SpaceMono.ttf",
+    "fileSize": 79904
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": 700,
+    "category": "Monospace",
+    "fileName": "SourceCodePro.ttf",
+    "fileSize": 120940
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": 700,
+    "category": "Monospace",
+    "fileName": "IBMPlexMono.ttf",
+    "fileSize": 130920
+  }
+]

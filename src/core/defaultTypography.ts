@@ -1,0 +1,40 @@
+import { TypographySettings } from '../types';
+
+export const DEFAULT_TYPOGRAPHY_SETTINGS: TypographySettings = {
+  text: 'AstriaxFontzz',
+  fontFamily: 'Inter',
+  fontStyle: 'Regular',
+  fontSize: 72,
+  fontWeight: 700,
+  letterSpacing: 4,
+  lineHeight: 1.2,
+  textAlign: 'center',
+  textColor: '#00f2fe',
+  backgroundColor: '#07090e',
+  isTransparentBg: false,
+  canvasWidth: 1920,
+  canvasHeight: 1080,
+  effects: {
+    shadowEnabled: true,
+    shadowOffsetX: 0,
+    shadowOffsetY: 8,
+    shadowBlur: 24,
+    shadowColor: 'rgba(0, 242, 254, 0.45)',
+    shadowOpacity: 0.8,
+    glowEnabled: true,
+    glowIntensity: 20,
+    glowRadius: 15,
+    glowColor: '#00f2fe',
+    outlineEnabled: false,
+    outlineThickness: 2,
+    outlineColor: '#ffffff',
+    outlineOpacity: 1,
+    gradientEnabled: true,
+    gradientType: 'linear',
+    gradientAngle: 90,
+    gradientColor1: '#00f2fe',
+    gradientColor2: '#9d4edd',
+    blur: 0,
+    opacity: 1
+  }
+};

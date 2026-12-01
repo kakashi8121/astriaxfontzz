@@ -1,0 +1,9 @@
+/node_modules/
+/dist/
+/release/
+/.agents/
+/*.exe*
+*.log
+.env
+.env.*
+!.env.example

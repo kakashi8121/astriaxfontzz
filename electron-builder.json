@@ -1,0 +1,55 @@
+{
+  "appId": "com.sriharee.astriaxfontzz",
+  "productName": "AstriaxFontzz",
+  "copyright": "Copyright © 2026 Sriharee (Kakashi)",
+  "directories": {
+    "output": "release",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**/*",
+    "package.json",
+    "assets/branding/**/*"
+  ],
+  "extraResources": [
+    {
+      "from": "assets/fonts",
+      "to": "fonts",
+      "filter": ["**/*"]
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      },
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "build/icon.ico",
+    "requestedExecutionLevel": "asInvoker"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": "always",
+    "createStartMenuShortcut": true,
+    "shortcutName": "AstriaxFontzz",
+    "artifactName": "AstriaxFontzz Setup.${ext}",
+    "uninstallDisplayName": "AstriaxFontzz - PC Font Generator",
+    "deleteAppDataOnUninstall": false,
+    "installerIcon": "build/icon.ico",
+    "uninstallerIcon": "build/icon.ico",
+    "installerHeaderIcon": "build/icon.ico"
+  },
+  "portable": {
+    "artifactName": "AstriaxFontzz.${ext}"
+  }
+}
